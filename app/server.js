@@ -1,6 +1,6 @@
 const http = require("node:http");
 
-const TITLE = "Fresh from the Orchard!";
+const TITLE = "Fresh from the Orchard";
 const COMMIT = process.env.COMMIT_SHA || "local";
 
 const server = http.createServer((req, res) => {

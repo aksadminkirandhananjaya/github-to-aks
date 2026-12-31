@@ -8,7 +8,7 @@ test("home page and health check return 200", async () => {
 
     const home = await fetch(base);
     assert.strictEqual(home.status, 200);
-    assert.match(await home.text(), /Apple Orchard/);
+    assert.match(await home.text(), /Fresh from the Orchard/);
 
     const health = await fetch(`${base}/healthz`);
     assert.strictEqual(health.status, 200);
